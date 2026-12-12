@@ -1,47 +1,116 @@
-### Hi Coders! 👋
-
-
-
 <h1 align="center">Mehul Shah</h1>
-<h3 align="center">A Web Developer from India.</h3>
+<h3 align="center">Forward Deployed Engineer · Full Stack, Web &amp; Mobile, Deployment, AI Automation</h3>
 
-
-<img align="right" alt="coding" width="400" src="https://github.com/Mehulshah702/Mehulshah702/blob/main/1_m43Pv4nJJgPdaxDAdLc8XQ.gif?raw=true">
-
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=mehulshah702&label=Profile%20views&color=0e75b6&style=flat" alt="mehulshah702" /> </p>
-
-- 🌱 I’m a student at **Parul University, India.**
-
-- 🌱 I’m a currently learning **React Native, Angular, Node.js, etc**
-
-- 🔭 I’m currently working on a **Travelling App**
-
-- 👯 I’m looking to collaborate on **various projects.**
-
-- 👨‍💻 All of my projects are available at [https://github.com/Mehulshah702](https://github.com/Mehulshah702)
-
-
-- 💬 Ask me about **React.js, MySQL, MongoDB, JavaScript, Python, etc**
-
-- 📫 How to reach me **shahmehul702@gmail.com**
-
-- 📄 Know about my experiences [https://aquamarine-cilka-67.tiiny.site](https://aquamarine-cilka-67.tiiny.site)
-
-- ⚡ Fun fact **I am Funny😅**
-
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/https://linkedin.com/in/mehul-shah-" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="https://linkedin.com/in/mehul-shah-" height="30" width="40" /></a>
-<a href="https://www.codechef.com/users/https://www.codechef.com/users/mehulshah702" target="blank"><img align="center" src="https://cdn.jsdelivr.net/npm/simple-icons@3.1.0/icons/codechef.svg" alt="https://www.codechef.com/users/mehulshah702" height="30" width="40" /></a>
-<a href="https://www.hackerrank.com/https://www.hackerrank.com/profile/shahmehul702" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/hackerrank.svg" alt="https://www.hackerrank.com/profile/shahmehul702" height="30" width="40" /></a>
-<a href="https://www.leetcode.com/https://leetcode.com/mehul702/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/leet-code.svg" alt="https://leetcode.com/mehul702/" height="30" width="40" /></a>
+<p align="center">
+  📍 Vadodara, Gujarat, India &nbsp;|&nbsp;
+  <a href="mailto:shahmehul702@gmail.com">shahmehul702@gmail.com</a> &nbsp;|&nbsp;
+  <a href="https://linkedin.com/in/mehul-shah-">LinkedIn</a> &nbsp;|&nbsp;
+  <a href="https://aquamarine-cilka-67.tiiny.site">Portfolio</a>
 </p>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://developer.android.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/android/android-original-wordmark.svg" alt="android" width="40" height="40"/> </a> <a href="https://angular.io" target="_blank" rel="noreferrer"> <img src="https://angular.io/assets/images/logos/angular/angular.svg" alt="angular" width="40" height="40"/> </a> <a href="https://aws.amazon.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" alt="aws" width="40" height="40"/> </a> <a href="https://getbootstrap.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" alt="bootstrap" width="40" height="40"/> </a> </p> <p align="left"> <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://www.djangoproject.com/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/django.svg" alt="django" width="40" height="40"/> </a> <a href="https://www.docker.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="docker" width="40" height="40"/> </a> <a href="https://dotnet.microsoft.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/dot-net/dot-net-original-wordmark.svg" alt="dotnet" width="40" height="40"/> </a> <a href="https://www.figma.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" width="40" height="40"/> </a> <a href="https://firebase.google.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/firebase/firebase-icon.svg" alt="firebase" width="40" height="40"/> </a> </p> <p align="left"> <a href="https://flutter.dev" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/flutterio/flutterio-icon.svg" alt="flutter" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://kafka.apache.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/apache_kafka/apache_kafka-icon.svg" alt="kafka" width="40" height="40"/> </a> <a href="https://kotlinlang.org" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/kotlinlang/kotlinlang-icon.svg" alt="kotlin" width="40" height="40"/> </a> <a href="https://laravel.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/laravel/laravel-plain-wordmark.svg" alt="laravel" width="40" height="40"/> </a> <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a> <a href="https://www.mathworks.com/" target="_blank" rel="noreferrer"> <img src="https://upload.wikimedia.org/wikipedia/commons/2/21/Matlab_Logo.png" alt="matlab" width="40" height="40"/> </a> <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </p> <p align="left"> </a> <a href="https://www.photoshop.com/en" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/photoshop/photoshop-line.svg" alt="photoshop" width="40" height="40"/> </a> <a href="https://www.php.net" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg" alt="php" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> <a href="https://reactnative.dev/" target="_blank" rel="noreferrer"> <img src="https://reactnative.dev/img/header_logo.svg" alt="reactnative" width="40" height="40"/> </a> <a href="https://tailwindcss.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="tailwind" width="40" height="40"/> </a> <a href="https://unity.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/unity3d/unity3d-icon.svg" alt="unity" width="40" height="40"/> </a> <a href="https://unrealengine.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/kenangundogan/fontisto/036b7eca71aab1bef8e6a0518f7329f13ed62f6b/icons/svg/brand/unreal-engine.svg" alt="unreal" width="40" height="40"/> </a> </p>
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=mehulshah702&label=Profile%20views&color=1f3a68&style=flat" alt="Profile views" />
+</p>
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=mehulshah702&show_icons=true&locale=en&layout=compact" alt="mehulshah702" /></p>
+---
 
+## 👋 About Me
 
+Forward Deployed Engineer who owns the whole path from client conversation to running product: I gather requirements directly with founders and clients, build full-stack web and mobile solutions, deploy and host them, then automate the work around them with AI.
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=mehulshah702&" alt="mehulshah702" /></p>
+I've built **6 production web platforms and 2 Android apps** end to end, including an in-house CRM whose AI agents follow up leads over WhatsApp, SMS and calls. I'm comfortable with unclear problems: **ask first, ship a small working version, train the team, and stay until it sticks.**
+
+## 💼 Currently
+
+**Forward Deployed Engineer — Unicrop Biochem Pvt. Ltd., Vadodara** *(Dec 2025 – Present)*
+
+- Work directly with founders, clients and the sales, operations and marketing teams to find where time is lost, then design, build and ship the fix without waiting for a spec.
+- Built and rolled out **SetuCRM**, the in-house CRM for pipelines, contacts and multi-channel outreach, now used daily across Unicrop Biochem, BulkAgroChem and Agroniv.
+- Took SetuCRM to mobile with two Android apps: **Setu SMS** for lead messaging and **Coliser** for tele-calling, each operated by an AI agent or a human rep.
+- Built an LLM agent on the Claude API that reads each lead's activity, sends bilingual WhatsApp follow-ups in the farmer's own language, answers crop, dose and price questions, and logs every message as a CRM note.
+- Own deployment end to end (releases, hosting, DNS) and tracking (GTM, GA4, Search Console, Google Ads, Merchant Center); train teams and write plain-language run notes so anyone can operate each tool.
+
+## 🚀 Key Projects
+
+*Web and mobile, live in production.*
+
+| Project | What it is | Stack | Link |
+|---|---|---|---|
+| **SetuCRM** | Sales CRM with AI WhatsApp outreach: pipelines, contacts and notes in one place; the agent runs hourly, messages leads, handles replies, moves stages and places orders | Laravel, MySQL, Claude API, WhatsApp | [setucrm.com](https://setucrm.com) |
+| **Setu SMS** | SetuCRM mobile app: SMS outreach to leads by AI agent or human rep | Android | — |
+| **Coliser** | SetuCRM mobile app: tele-calling leads by AI agent or human rep | Android | — |
+| **BulkAgroChem** | Agrochemical store: 100+ products, cart, OTP login, AI chat assistant | Laravel | [bulkagrochem.com](https://bulkagrochem.com) |
+| **Unicrop Biochem** | B2B catalogue of 230+ products, quote leads, city-level SEO pages | Laravel | [unicropbiochem.com](https://unicropbiochem.com) |
+| **Instant Post Maker** | AI social-post generator (SaaS) with 3-tier subscription billing | Laravel | [instantpostmaker.com](https://instantpostmaker.com) |
+| **Shri Hari Tiffin** | Meal subscriptions, Toronto: wallet billing, 5 plans, pause/skip | Laravel | [shriharitiffin.com](https://shriharitiffin.com) |
+| **Finchbyte** | Agency sales funnel, CRM and client reporting portal | Laravel | [finchbyte.com](https://finchbyte.com) |
+| **Client deliveries** | AirX Wellness (India), BongMart (Canada): requirements to launch, direct with clients | — | [airxwellness.com](https://airxwellness.com) · [bongmart.ca](https://bongmart.ca) |
+
+## 🛠️ Technical Skills
+
+| Area | Tools |
+|---|---|
+| **AI & Automation** | Claude, OpenAI and Gemini APIs, LLM agents, prompt design, n8n workflows |
+| **Full Stack** | Laravel, PHP, React, Next.js, Node.js, Python, JavaScript, HTML, CSS, SQL, MySQL, MongoDB |
+| **Mobile** | Android app development, SMS and telephony integration, CRM-connected mobile clients |
+| **APIs & Integrations** | REST APIs, webhooks, WebSockets, WhatsApp Business, Twilio, OTP (SMS/email), PHPMailer |
+| **Deployment & DevOps** | Git/GitHub, Postman, Cloudflare, Vercel, cPanel, Hostinger, Google Cloud, DNS, releases |
+| **Analytics & Growth** | Google Tag Manager, GA4, Search Console, Google Ads, Merchant Center |
+| **Client Delivery** | Requirement discovery, demos, feedback rounds, team training, handover notes, post-launch support |
+
+<p align="left">
+  <img src="https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=anthropic&logoColor=white" alt="Claude" />
+  <img src="https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white" alt="OpenAI" />
+  <img src="https://img.shields.io/badge/Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white" alt="Gemini" />
+  <img src="https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white" alt="n8n" />
+  <img src="https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white" alt="Laravel" />
+  <img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white" alt="PHP" />
+  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
+  <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" alt="Next.js" />
+  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js" />
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL" />
+  <img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white" alt="MongoDB" />
+  <img src="https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white" alt="Android" />
+  <img src="https://img.shields.io/badge/Twilio-F22F46?style=for-the-badge&logo=twilio&logoColor=white" alt="Twilio" />
+  <img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp" />
+  <img src="https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=cloudflare&logoColor=white" alt="Cloudflare" />
+  <img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Vercel" />
+  <img src="https://img.shields.io/badge/Google_Cloud-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white" alt="Google Cloud" />
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
+  <img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white" alt="Postman" />
+  <img src="https://img.shields.io/badge/Google_Analytics-E37400?style=for-the-badge&logo=googleanalytics&logoColor=white" alt="GA4" />
+  <img src="https://img.shields.io/badge/Tag_Manager-246FDB?style=for-the-badge&logo=googletagmanager&logoColor=white" alt="GTM" />
+</p>
+
+## 🧑‍💻 Earlier Experience
+
+- **Full Stack Developer Intern — CODTECH IT Solutions** *(Jan – Apr 2025)*: real-time WebSocket chat app, React document editor.
+- **PHP Developer Intern — BIT Infotech (UNI-HIVE CRM)** *(Dec 2024 – Jan 2025)*: Laravel modules, MySQL tuning, PHPMailer.
+
+## 🎓 Education & Certifications
+
+- **B.Tech, Computer Science & Engineering** — Parul Institute of Technology, Vadodara · CGPA 6.9/10 *(2021 – 2025)*
+- NPTEL (Swayam) — Software Engineering
+- Internship certificates — CODTECH IT Solutions, BIT Infotech
+
+## 📊 GitHub Stats
+
+<p align="center">
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=mehulshah702&show_icons=true&hide_border=true&theme=default" alt="GitHub stats" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mehulshah702&layout=compact&hide_border=true" alt="Top languages" />
+</p>
+
+## 🤝 Let's Connect
+
+I'm open to Forward Deployed Engineer, full-stack and AI automation roles, and to projects where someone needs a working fix, not a long spec.
+
+<p align="left">
+  <a href="mailto:shahmehul702@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="https://linkedin.com/in/mehul-shah-"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://aquamarine-cilka-67.tiiny.site"><img src="https://img.shields.io/badge/Portfolio-1f3a68?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
+  <a href="https://leetcode.com/mehul702/"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode" /></a>
+  <a href="https://www.hackerrank.com/profile/shahmehul702"><img src="https://img.shields.io/badge/HackerRank-00EA64?style=for-the-badge&logo=hackerrank&logoColor=black" alt="HackerRank" /></a>
+  <a href="https://www.codechef.com/users/mehulshah702"><img src="https://img.shields.io/badge/CodeChef-5B4638?style=for-the-badge&logo=codechef&logoColor=white" alt="CodeChef" /></a>
+</p>
